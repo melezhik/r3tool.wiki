@@ -1,7 +1,7 @@
 
 Recently I've started an experimental [tool](https://github.com/melezhik/r3tool) called **R3** - Rakudo Releases Readiness Tool. 
 
-The tool aims to help Rakudo release managers and developer *prepare Rakudo releases* and enable Rakudo users to *file Rakudo bugs* as simple and repeatable test scenarios.
+The tool aims to help Rakudo release managers and developers *prepare Rakudo releases* and enable Rakudo users to *file Rakudo bugs* as simple and repeatable test scenarios.
 
 In this post I am going to give a brief introduction to the tool, hoping this will spur some interests among Raku folks.
 
