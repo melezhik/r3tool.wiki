@@ -125,7 +125,7 @@ tomty --env-edit 2021_04
 /root/projects/r3tool/.tomty/env/config.2021_04.pl6 does not exit,
 do you want to create it? (type Y to confirm): Y
 
-%ENV = "/tmp/whateverable/rakudo-moar/33c589c682123a9bd60ad04752bbdaa4e8beb2d0/bin/raku";
+%*ENV<RAKUBIN> = "/tmp/whateverable/rakudo-moar/33c589c682123a9bd60ad04752bbdaa4e8beb2d0/bin/raku";
 
 %();
 ```
