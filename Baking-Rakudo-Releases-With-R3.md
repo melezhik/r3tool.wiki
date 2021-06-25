@@ -151,7 +151,7 @@ Follow thorough tags [explanation](https://github.com/melezhik/r3tool#tests-grou
 
 ## Conclusion
 
-R3 is an experimental tool so far. I am just testing the water and see how it goes with existing Rakudo GH issue base.
+R3 is an experimental tool so far. I am just testing the water and see how it goes with existing Rakudo GH issues base.
 
 If this post sparks any interest within Raku community, I'd be glad to hear any feedback.
 
