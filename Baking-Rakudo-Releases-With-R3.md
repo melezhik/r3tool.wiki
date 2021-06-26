@@ -59,7 +59,7 @@ you test is ready. run it using:
 tomty 1234
 ```
 
-An issue draft script would ask you a few questions, like issue number which should be a GH issue number, as well as tags, which we talk about latter. Once draft is finished you can run against certain Rakudo version. In this example I use whateverable version of Rakudo for a certain commit:
+An issue draft script would ask you a few questions, like an issue number which should be a GH issue number, as well as tags, which we talk about latter. Once a draft is finished you can run it against certain Rakudo version. In this example I use whateverable version of Rakudo for a certain commit:
 
 ```bash
 export RAKUBIN=/tmp/whateverable/rakudo-moar/f7e9b92dc95a460d7cb36071ab0d1422caacd811/bin/raku
@@ -79,7 +79,7 @@ tomty 1234
 [1234] :: Built on MoarVM version 2021.06-6-g6977d0591.
 ```
 
-Now let's change test a bit to reflect some real [bug](https://github.com/rakudo/rakudo/issues/4369) case:
+Now let's change the test a bit to reflect some real [bug](https://github.com/rakudo/rakudo/issues/4369) case:
 
 ```bash
 nano 1234/task.bash
@@ -91,7 +91,7 @@ $RAKUBIN -v
 $RAKUBIN -e 'my $s = ; $s.substr-rw(0,1) = "3"; say $s'
 ```
 
-The test again should fail for Rakudo version *2021.04*
+The test should fail for the Rakudo version *2021.04*
 
 ```bash
 export RAKUBIN=/tmp/whateverable/rakudo-moar/33c589c682123a9bd60ad04752bbdaa4e8beb2d0/bin/raku
@@ -118,7 +118,7 @@ tomty 1234
 
 ## Working with different Rakudo versions
 
-You can setting mnemonic tomty environment to switch between different Rakudo version, instead of exporting git sha versions it's possible to set mnemonic alias:
+You can set a mnemonic [tomty environment](https://github.com/melezhik/Tomty#environments) to switch between different Rakudo versions, instead of exporting `RAKUBIN` evn variable every time:
 
 ```bash
 tomty --env-edit 2021_04
@@ -130,7 +130,7 @@ do you want to create it? (type Y to confirm): Y
 %();
 ```
 
-Now if you want to run test against *2021.04* Rakudo version:
+Now, if you want to run a test against *2021.04* Rakudo version:
 
 ```bash
 tomty --env=2021_04 1234
@@ -138,22 +138,24 @@ tomty --env=2021_04 1234
 
 ## Working with tags
 
-Remember tags we've set during issue draft? Tags are just mnemonic labels allowing to run tests for certain issues. 
+Remember tags we've set during an issue draft? Tags are just mnemonic labels allowing to run tests for certain issues. 
 
-To use tags, just add `--only` or `--skip` flag for tomty test runner. For example to run only closed issue in the upcoming *2021.07* release: 
+To use tags, just add `--only` or `--skip` flag for tomty test runner. For example, to run only closed issues in the upcoming *2021.07* release: 
 
 ```bash
 tomty --only=rc_2021_07+closed
 ```
 
-Follow thorough tags [explanation](https://github.com/melezhik/r3tool#tests-groups) on R3 tool doc pages to know more about tags. Also the list of [existing tags](https://github.com/melezhik/r3tool#list-of-tags) could be found there.
+Follow thorough tags [explanation](https://github.com/melezhik/r3tool#tests-groups) on R3 tool doc pages to know more about tags. 
+
+The list of [existing tags](https://github.com/melezhik/r3tool#list-of-tags) could be found there as well.
 
 
 ## Conclusion
 
-R3 is an experimental tool so far. I am just testing the water and see how it goes with existing Rakudo GH issues base.
+R3 is an experimental tool so far. I am just testing the water and see how it goes with existing Rakudo GH [issues base](https://github.com/rakudo/rakudo/issues).
 
-If this post sparks any interest within Raku community, I'd be glad to hear possible direction for development.
+If this post sparks any interest within Raku community, I'd be glad to hear possible direction for further development.
 
 Thank you for reading.
 
