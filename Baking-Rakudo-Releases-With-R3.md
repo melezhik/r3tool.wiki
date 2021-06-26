@@ -116,6 +116,8 @@ tomty 1234
 [1234] :: task 1234 FAILED
 ```
 
+Please follow R3 documentation on more information [how to write tests](https://github.com/melezhik/r3tool/blob/master/docs/how-to-write-tests.me).
+
 ## Working with different Rakudo versions
 
 You can set a mnemonic [tomty environment](https://github.com/melezhik/Tomty#environments) to switch between different Rakudo versions, instead of exporting `RAKUBIN` evn variable every time:
