@@ -7,7 +7,7 @@ In this post I am going to give a brief introduction to the tool, hoping this wi
 
 ## Installation
 
-Installation is pretty simple, you'll a few Raku modules supporting the tool as well few Sparrow plugins:
+Installation is pretty simple, you'll have to install a few Raku modules supporting the tool as well few Sparrow plugins:
 
 ```bash
 # install dependencies
