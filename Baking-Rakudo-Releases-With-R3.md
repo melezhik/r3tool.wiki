@@ -116,7 +116,7 @@ tomty 1234
 [1234] :: task 1234 FAILED
 ```
 
-Please follow R3 documentation on more information [how to write tests](https://github.com/melezhik/r3tool/blob/master/docs/how-to-write-tests.me).
+Please follow R3 documentation on more information [how to write tests] (https://github.com/melezhik/r3tool/blob/master/docs/how-to-write-tests.md).
 
 ## Working with different Rakudo versions
 
