@@ -152,6 +152,7 @@ Follow thorough tags [explanation](https://github.com/melezhik/r3tool#tests-grou
 
 The list of [existing tags](https://github.com/melezhik/r3tool#list-of-tags) could be found there as well.
 
+Tags could be very useful for release managers to get useful information before they cut releases and publish changelogs.
 
 ## Conclusion
 
